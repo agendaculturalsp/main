@@ -86,7 +86,7 @@ const { useState, useEffect, useMemo } = React;
 // ---------------------------------------------------------------------------
 const MONTH_LABEL = "Setembro";
 const YEAR_LABEL = "2026";
-const LAST_UPDATED = "01/09/2026";
+const LAST_UPDATED = "18/12/2026";
 
 const CATEGORY_STYLES = {
   musica: { label: "Música", bg: "var(--tag-neutral-bg)", fg: "var(--tag-neutral-fg)" },
@@ -157,6 +157,9 @@ const ALL_EVENTS = WEEKS.flatMap((w) => w.events);
 // Estrutura igual à de EVENT, mas com "period" no lugar de "date" (texto livre).
 // ---------------------------------------------------------------------------
 const ONGOING = [
+  { id: "e-sesc-parque-dom-pedro-ii-abertura", period: "Dezembro · 19 e 20/12", title: "Abertura do Sesc Parque Dom Pedro II", venue: "Sesc Parque Dom Pedro II — Praça São Vito", cat: "feira", desc: "Vanessa da Mata ('Todas Elas', sáb 19 às 20h) e Luedji Luna (sáb 19 às 13h, vencedora do Grammy Latino 2025) abrem a nova unidade do Sesc no centro histórico, em um fim de semana com mais de 80 atrações gratuitas entre shows, teatro, dança, circo e esporte. Shows gratuitos, com ingresso só pela internet a partir do meio-dia do próprio dia.", highlight: true },
+  { id: "e-oficina-senhora-dos-afogados", period: "Dezembro · 18, 19, 20, 21 e 23/12", title: "Senhora dos Afogados", venue: "Teat(r)o Oficina Uzyna Uzona", cat: "teatro", desc: "Últimos dias! Marcelo Drummond é o juiz Misael na montagem de Monique Gardenberg para a tragédia de Nelson Rodrigues, ao lado de Lara Tremouroux e Leona Cavalli. Temporada curta de sete apresentações, que encerra em 23/12. Seg, sex e sáb às 20h, dom às 19h e qua 23/12 às 14h30 (sessão Dia de Luís). R$ 140 (meia R$ 70); morador do Bixiga paga R$ 50 na bilheteria, mediante comprovante de endereço. 150 min, 16 anos.", highlight: false, url: "https://vivaacidadenews.com.br/events/senhora-dos-afogados-teatro-oficina/" },
+  { id: "e-mundopensante-reveiao-tropicaos", period: "Dezembro · 31/12", title: "Reveião Tropicaos", venue: "Mundo Pensante", cat: "musica", desc: "A festa Tropicaos vira o ano no Bixiga a partir das 21h, com ingressos a partir de R$ 70, segundo a página da casa na Shotgun. Entrada só para maiores de 18 anos.", highlight: false, url: "https://shotgun.live/en/events/31-12-reveiao-tropicaos-no-mundo-pensante" },
   { id: "e-masp-coletiva-setembro", period: "Em cartaz o mês todo, a partir de 4 de setembro, até janeiro de 2027", title: "Histórias latino-americanas — a coletiva", venue: "MASP", cat: "expo", desc: "Amanda Carneiro e Julieta González (com assistência de Teo Teotonio) reúnem 187 obras de 148 artistas de 20 países em cinco andares do edifício Pietro Maria Bardi, do período pré-colonial à arte contemporânea. É o ápice do ciclo curatorial do museu em 2026.", highlight: true, url: "https://masp.org.br/exposicoes/historias-latino-americanas" },
   { id: "e-masp-latino", period: "Em cartaz o mês todo", title: "Histórias Latino-Americanas — as individuais", venue: "MASP", cat: "expo", desc: "Ao redor da coletiva, o ciclo anual do museu segue com individuais de Santiago Yahuarcani, Damián Ortega, La Chola Poblete e Carolina Caycedo, além de cursos, palestras e seminários.", highlight: false },
   { id: "e-tmsp-don-carlo", period: "Temporada: 18 a 26/09", title: "Don Carlo, de Verdi", venue: "Theatro Municipal", cat: "teatro", desc: "Atalla Ayan (Don Carlo), Ailyn Pérez (Elisabetta) e Luiz-Ottavio Faria (Felipe II) trazem de volta ao Municipal, depois de 21 anos, a grande ópera em cinco atos inspirada em Schiller. Direção musical de Roberto Minczuk e encenação de Caetano Vilela, em cerca de quatro horas e meia.", highlight: true, url: "https://theatromunicipal.org.br/eventos/opera-don-carlo/" },
